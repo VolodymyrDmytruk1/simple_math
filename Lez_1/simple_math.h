@@ -12,6 +12,5 @@
     int sum(int a, int b);
 
     //media: 2 interi in input --> float
+    float avg(int a, int b);
  #endif
-
- #define denom 20
